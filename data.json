@@ -70,45 +70,6 @@
       ]
     },
     {
-      "id": 2,
-      "title": "Análisis y Diseño de Base de Datos de equipos de monitoreo",
-      "category": "Arquitectura de Sistemas",
-      "status": "Completado",
-      "featured": false,
-      "period": "Oct 2025 – Feb 2026",
-      "need": "Organizar la información de equipos de grabación y monitoreo.",
-      "summary": "Datos desordenados, inconsistentes y sin estructura relacional.",
-      "solution": "A partir de un relevamiento por parte del área limpié los datos y diseñé una base relacional normalizada y robusta.",
-      "result": "Información estructurada, consistente y lista para análisis y sistemas operativos.",
-      "observations": "El proyecto se dió por concluído, aunque el mantenimiento de la Base de Datos de equipo es contínuo.",
-      "topics": [
-        "Integración de Sistemas",
-        "Documentación",
-        "Estandarización de la Información",
-        "Modelado de datos"
-      ],
-      "skills": [
-        "Arquitectura",
-        "Diseño de Soluciones",
-        "Organización de la Información"
-      ],
-      "technologies": [
-        "Excel",
-        "SQL"
-      ],
-      "evidences": [
-        {
-          "type": "Captura",
-          "title": "Diseño Entidad-Relación",
-          "description": "Diseño de la base de datos luego del relevamiento, analisis y limpieza"
-        }
-      ],
-      "lessons": [
-        "Manejo correcto de activos",
-        "Antes de analizar, es crítico tener datos bien estructurados"
-      ]
-    },
-    {
       "id": 3,
       "title": "Sistema de aforo mediante formularios con QR",
       "category": "Transformación Digital",
@@ -156,60 +117,6 @@
       ]
     },
     {
-      "id": 4,
-      "title": "Dashboards operativos en Power BI",
-      "category": "Business Intelligence",
-      "status": "En Progreso",
-      "featured": false,
-      "period": "Oct 2025 – Actualidad",
-      "need": "Visualizar y centralizar información operativa de múltiples fuentes.",
-      "summary": "Muchos datos dispersos sin visibilidad clara ni soporte para la toma de decisiones.\nSe identificaron fuentes clave (formularios, listas, inventario, eventos) y métricas relevantes.",
-      "solution": "Desarrollé varios dashboards interactivos en Power BI conectados a distintas fuentes (SharePoint, Forms, etc.).",
-      "result": "Visibilidad en tiempo real del estado operativo, facilitando el control, seguimiento y toma de decisiones.",
-      "observations": "",
-      "topics": [
-        "Modelado de datos",
-        "Machine Learning",
-        "Integración de Sistemas",
-        "Estandarización de la Información"
-      ],
-      "skills": [
-        "Modelado de Datos",
-        "Analítica de Datos",
-        "Visualización de Datos",
-        "Organización de la Información"
-      ],
-      "technologies": [
-        "Power BI",
-        "Excel",
-        "Power Automate",
-        "SharePoint"
-      ],
-      "evidences": [
-        {
-          "type": "Captura",
-          "title": "Dashboard 1",
-          "description": "Ejemplo Aforo de salas"
-        },
-        {
-          "type": "Captura",
-          "title": "Dashboard 2",
-          "description": "Ejemplo Dashboard informes"
-        },
-        {
-          "type": "Captura",
-          "title": "Dashboard 3",
-          "description": "Ejemplo Dashboard de estado de camaras"
-        }
-      ],
-      "lessons": [
-        "Menos visualizaciones pero bien diseñadas generan más valor que dashboards sobrecargados.",
-        "Los usuarios operativos necesitan información clara e inmediata, no análisis complejos.",
-        "Un dashboard efectivo evoluciona iterativamente según el feedback de los usuarios.",
-        "La estandarización de fuentes (Forms, SharePoint, etc.) simplifica enormemente el ecosistema de BI."
-      ]
-    },
-    {
       "id": 5,
       "title": "Gestión de Órdenes de Trabajo - Power App",
       "category": "Transformación Digital",
@@ -252,46 +159,6 @@
         "La adopción depende de una interfaz simple y clara para el usuario final.",
         "Estandarizar procesos reduce ambigüedad y mejora la eficiencia del equipo.",
         "Integrar con otras herramientas (BI, notificaciones) potencia el valor del sistema."
-      ]
-    },
-    {
-      "id": 6,
-      "title": "Calculadoras de Apuestas (Dados y Ruleta)",
-      "category": "Desarrollo de Software",
-      "status": "Completado",
-      "featured": false,
-      "period": "Nov 2025 – Nov 2025",
-      "need": "Calcular pagos y evaluar distintos escenarios de apuestas.",
-      "summary": "Los cálculos manuales eran propensos a error y poco prácticos, además de presentar una distracción para los operadores.",
-      "solution": "Consulté a referentes sobre las reglas de juego, tipos de apuestas y estructuras de pago.\nDesarrollé una aplicación en Python para calcular apuestas de ruleta y dados, permitiendo simular resultados y guardarlos en un archivo para control.",
-      "result": "Mayor precisión en cálculos y posibilidad de analizar distintos escenarios de apuestas, archivando el registro de ganancias o pérdidas.",
-      "observations": "",
-      "topics": [
-        "Automatización"
-      ],
-      "skills": [
-        "Desarrollo de aplicaciones",
-        "Diseño de Soluciones",
-        "Resolución de Problemas"
-      ],
-      "technologies": [
-        "Python"
-      ],
-      "evidences": [
-        {
-          "type": "Captura",
-          "title": "Dados",
-          "description": "Aplicación de calculo para apuestas de Dados"
-        },
-        {
-          "type": "Captura",
-          "title": "Ruleta",
-          "description": "Captura de aplicación para calculo de Ruleta"
-        }
-      ],
-      "lessons": [
-        "La programación permite validar rápidamente escenarios hipotéticos.",
-        "Automatizar cálculos reduce errores humanos, mejora la confiabilidad y reduce tiempo."
       ]
     },
     {
@@ -389,47 +256,6 @@
       ]
     },
     {
-      "id": 9,
-      "title": "Captura remota de imágenes de cámaras (API Dahua)",
-      "category": "Seguridad Electrónica",
-      "status": "Completado",
-      "featured": false,
-      "period": "Ene 2026 – Mar 2026",
-      "need": "Conocer el estado actualizado de equipos asignados a diferentes delegaciones.",
-      "summary": "El acceso manual a cada cámara era ineficiente y poco escalable.\nSe evaluó el uso de la API de los dispositivos Dahua para acceso remoto automatizado.",
-      "solution": "Creé un script en Python que consume la API de las grabadoras Dahua para capturar imágenes de cámaras en tiempo real de forma remota.",
-      "result": "Automatización del acceso a cámaras, reduciendo tiempos y facilitando tareas de monitoreo y control.",
-      "observations": "",
-      "topics": [
-        "Automatización",
-        "Integración de Sistemas",
-        "Documentación",
-        "Computer Vision"
-      ],
-      "skills": [
-        "Automatización",
-        "Resolución de Problemas",
-        "Organización de la Información",
-        "Diseño de Soluciones"
-      ],
-      "technologies": [
-        "Python",
-        "API"
-      ],
-      "evidences": [
-        {
-          "type": "Documento",
-          "title": "Script para captura",
-          "description": "Archivo \".py\" del script para capturas."
-        }
-      ],
-      "lessons": [
-        "Automatizar tareas repetitivas mejora la eficiencia en entornos técnicos.",
-        "Entender la infraestructura es clave para diseñar soluciones robustas.",
-        "Pequeñas automatizaciones pueden escalar a soluciones más complejas de monitoreo."
-      ]
-    },
-    {
       "id": 10,
       "title": "Estandarización y renombrado masivo de cámaras",
       "category": "Seguridad Electrónica",
@@ -471,79 +297,6 @@
       ]
     },
     {
-      "id": 11,
-      "title": "Planos de cobertura de cámaras y detección de puntos ciegos",
-      "category": "Seguridad Electrónica",
-      "status": "En Progreso",
-      "featured": false,
-      "period": "Feb 2026 – Actualidad",
-      "need": "Evaluar la cobertura real de cámaras en cada sala.",
-      "summary": "No había visibilidad clara de los puntos cubiertos y zonas sin monitoreo en las salas.",
-      "solution": "Se superpusieron imágenes reales de cámaras sobre planos de las salas, considerando ángulos de visión.\nSe utilizaron planos con representación visual del campo de cobertura y detección de puntos ciegos.",
-      "result": "Identificación de áreas sin cobertura, facilitando mejoras en la disposición de cámaras.",
-      "observations": "",
-      "topics": [
-        "Documentación",
-        "Integración de Sistemas"
-      ],
-      "skills": [
-        "Analítica de Datos",
-        "Organización de la Información",
-        "Diseño de Soluciones"
-      ],
-      "technologies": [
-        "pdf"
-      ],
-      "evidences": [],
-      "lessons": [
-        "El análisis de cobertura es clave para garantizar la efectividad de sistemas de seguridad."
-      ]
-    },
-    {
-      "id": 12,
-      "title": "Sistema de reconocimiento facial para control de accesos (ArcFace)",
-      "category": "Seguridad Electrónica",
-      "status": "Completado",
-      "featured": false,
-      "period": "Ene 2026 – Abr 2026",
-      "need": "Comparar personas con ingreso prohibido de forma automática.",
-      "summary": "Se evaluó el uso de reconocimiento facial para comparar rostros en tiempo real contra una base de datos.",
-      "solution": "Aplicación en Python utilizando ArcFace para identificar rostros y compararlos con una lista de personas restringidas.",
-      "result": "Automatización del control de accesos, aumentando la capacidad de detección (luego reemplazado por solución nativa en cámaras Dahua).",
-      "observations": "Actualmente se utiliza la tecnología en cámaras Dahua con reconocimiento facial y alertas en Dahua DSS.",
-      "topics": [
-        "Machine Learning",
-        "Automatización"
-      ],
-      "skills": [
-        "Desarrollo de aplicaciones",
-        "Automatización",
-        "Arquitectura"
-      ],
-      "technologies": [
-        "Python",
-        "IA",
-        "Procesamiento de Imagenes"
-      ],
-      "evidences": [
-        {
-          "type": "Captura",
-          "title": "Aplicación 1",
-          "description": "Funcionamiento de aplicación"
-        },
-        {
-          "type": "Captura",
-          "title": "Aplicación 2",
-          "description": "Funcionamiento de aplicación."
-        }
-      ],
-      "lessons": [
-        "Integrar modelos de visión computacional en entornos reales implica nuevos desafíos.",
-        "Las soluciones propias pueden ser reemplazadas por hardware especializado más eficiente.",
-        "La experimentación permite entender el potencial real de la IA en casos de uso concretos."
-      ]
-    },
-    {
       "id": 13,
       "title": "PowerApp de gestión de inventario",
       "category": "Transformación Digital",
@@ -552,7 +305,7 @@
       "period": "Ene 2026 – Ene 2026",
       "need": "Controlar el inventario de activos de forma precisa y trazable.",
       "summary": "Faltaba control sobre ingresos, egresos y estado del stock.\nArmarios se mantenían con candado con un solo responsable.",
-      "solution": "Se definieron flujos de movimientos (alta, baja, préstamo, devolución) y estructura de datos.\nDiseñe una aplicación en Power Apps (web y móbil) conectada a SharePoint para gestión de inventario, con lectura de códigos de barras y dashboards en Power BI.",
+      "solution": "Se definieron flujos de movimientos (alta, baja, préstamo, devolución) y estructura de datos.\nDiseñe una aplicación en Power Apps (web y móvil) conectada a SharePoint para gestión de inventario, con lectura de códigos de barras y dashboards en Power BI.",
       "result": "Mayor control, trazabilidad y transparencia en la gestión de activos.\nSolicitud para escalar y conectar a base de datos de equipos activos.",
       "observations": "Rápidamente se convirtió en una herramienta indispensable para el área técnica.",
       "topics": [
@@ -681,129 +434,6 @@
         "Este tipo de soluciones transforma operaciones reactivas en proactivas.",
         "El manejo de eventos en tiempo real exige robustez ante fallos, latencia y pérdida de datos.",
         "Diferenciar visual y sonoramente los tipos de alertas mejora la reacción operativa."
-      ]
-    },
-    {
-      "id": 16,
-      "title": "Conversor de eventos JSON a CSV (para aplicación de alarmas)",
-      "category": "Analítica de Datos",
-      "status": "Completado",
-      "featured": false,
-      "period": "Abr 2026 – Abr 2026",
-      "need": "Analizar eventos de alarmas generados en formato JSON por aplicación de alarmas CCTV.",
-      "summary": "El formato JSON no es fácilmente utilizable como herramientas de análisis.\nEl archivo generado por la aplicación es un JSON complejo.",
-      "solution": "Script en Python que transforma archivos JSON a CSV estructurados.",
-      "result": "Datos listos para análisis en herramientas como Excel o Power BI.",
-      "observations": "",
-      "topics": [
-        "Automatización",
-        "Transformación Digital"
-      ],
-      "skills": [
-        "Modelado de Datos",
-        "Organización de la Información"
-      ],
-      "technologies": [
-        "Python",
-        "JSON",
-        "CSV"
-      ],
-      "evidences": [
-        {
-          "type": "Captura",
-          "title": "Aplicación",
-          "description": "Pantalla principal"
-        }
-      ],
-      "lessons": [
-        "La preparación de datos es una etapa crítica en cualquier proceso analítico.",
-        "Los logs operativos son una fuente valiosa de insights.",
-        "Convertir formatos correctamente evita pérdida de información."
-      ]
-    },
-    {
-      "id": 17,
-      "title": "Generador de contraseñas seguras con encriptación",
-      "category": "Seguridad Electrónica",
-      "status": "Completado",
-      "featured": false,
-      "period": "Mar 2026 – Mar 2026",
-      "need": "Gestionar contraseñas seguras para múltiples equipos.",
-      "summary": "Uso prolongado de contraseñas, sin cambio periódico ni registro consistente, generando riesgos de seguridad.",
-      "solution": "Se definieron criterios de seguridad (longitud, complejidad, no repetición).\nDiseñé una aplicación en Python que genera contraseñas aleatorias seguras y las almacena en un vault encriptado para evitar reutilización.",
-      "result": "Mejora en la seguridad de accesos y control sobre credenciales utilizadas.",
-      "observations": "",
-      "topics": [
-        "Automatización",
-        "Transformación Digital"
-      ],
-      "skills": [
-        "Diseño de Soluciones",
-        "Gestión de Cambio",
-        "Consultoría"
-      ],
-      "technologies": [
-        "Python"
-      ],
-      "evidences": [
-        {
-          "type": "Captura",
-          "title": "Aplicación",
-          "description": "Pantalla principal con contraseñas generadas"
-        }
-      ],
-      "lessons": [
-        "La seguridad no depende solo de tecnología, sino de procesos consistentes.",
-        "Automatizar la generación de contraseñas elimina el factor humano como riesgo.",
-        "El almacenamiento seguro (vault) es tan importante como la generación."
-      ]
-    },
-    {
-      "id": 18,
-      "title": "Sistema de gestión de playa de estacionamiento con biometría y videovigilancia",
-      "category": "Seguridad Electrónica",
-      "status": "En Progreso",
-      "featured": true,
-      "period": "Ene 2026 – Actualidad",
-      "need": "Controlar el acceso vehicular y la disponibilidad de la playa de estacionamiento de forma automatizada.\nReubicar personal de playa a puestos de vigilancia.",
-      "summary": "Se evaluó el uso de reconocimiento facial para validar usuarios, junto con conteo de plazas disponibles y control de barreras.",
-      "solution": "Creé una aplicación en Python que integra biométricos y equipos Dahua para validar accesos, gestionar disponibilidad de espacios y automatizar la apertura de barrera, incluyendo dashboard y controles manuales.",
-      "result": "Sistema automatizado de control de estacionamiento con mayor seguridad, trazabilidad y eficiencia operativa.",
-      "observations": "",
-      "topics": [
-        "Arquitectura de Sistemas",
-        "Automatización",
-        "Gestión de Procesos",
-        "Integración de Sistemas"
-      ],
-      "skills": [
-        "Desarrollo de aplicaciones",
-        "Transformación Digital",
-        "Diseño de Soluciones"
-      ],
-      "technologies": [
-        "Python",
-        "PyQt6",
-        "API",
-        "Procesamiento de Imagenes"
-      ],
-      "evidences": [
-        {
-          "type": "Captura",
-          "title": "Dashboard",
-          "description": "Pantalla principal de aplicacion"
-        },
-        {
-          "type": "Captura",
-          "title": "Flujo de trabajo",
-          "description": "Flujo de trabajo de la aplicación"
-        }
-      ],
-      "lessons": [
-        "La combinación de biometría + lógica de negocio permite automatizar decisiones complejas.",
-        "Siempre debe existir un modo manual para contingencias.",
-        "Controlar recursos físicos (espacios) agrega complejidad respecto a sistemas digitales.",
-        "La sincronización entre múltiples dispositivos es un desafío clave en arquitectura."
       ]
     },
     {
