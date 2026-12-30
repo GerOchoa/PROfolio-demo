@@ -1,6 +1,6 @@
 # Knowledge Base Profesional
 
-Base de conocimiento personal para documentar, organizar y gestionar proyectos profesionales.
+Base de conocimiento personal para documentar, organizar y gestionar proyectos profesionales, con la capacidad de organizar tarjetas de proyecto en historias y exportar en pdf.
 
 ## Estructura del proyecto
 
@@ -61,7 +61,7 @@ python main.py
 compile.bat
 ```
 
-El ejecutable quedará en `dist/KnowledgeBase/KnowledgeBase.exe`.
+El ejecutable quedará en `dist/PROfolio/PROfolio.exe`.
 La base de datos `knowledge_base.db` se crea automáticamente junto al ejecutable.
 
 ## Paleta de colores
@@ -73,10 +73,3 @@ La base de datos `knowledge_base.db` se crea automáticamente junto al ejecutabl
 | Teal principal | `#0F7173` |
 | Negro | `#0F0F10` |
 | Gris oscuro | `#2A2A2E` |
-
-## Roadmap V2
-
-- Generación de CV/Portfolio en PDF
-- Exportación a LinkedIn
-- Casos de estudio markdown
-- Preparación de entrevistas (STAR)
