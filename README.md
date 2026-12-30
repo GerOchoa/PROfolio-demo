@@ -7,7 +7,7 @@ Base de conocimiento personal para documentar, organizar y gestionar proyectos p
 ```
 professional_kb/
 ├── main.py                  # Punto de entrada
-├── config.py                # ⚙️  Configurar perfil aquí
+├── config.py                # Configurar perfil aquí
 ├── compile.bat              # Compilar con PyInstaller (Windows)
 ├── KnowledgeBase.spec       # Spec de PyInstaller
 ├── requirements.txt
